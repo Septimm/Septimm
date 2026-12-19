@@ -1,33 +1,40 @@
 # Karim Mesloub
 
-**Product Builder · Marketing et e-commerce · Île-de-France**
+**Directeur marketing et e-commerce · Product Builder · Île-de-France**
 
-Après avoir dirigé des équipes opérationnelles et commerciales, je conçois aujourd’hui des outils métier. Mon travail consiste à identifier ce que l’IA peut prendre en charge et les décisions que l’équipe doit garder.
+J’ai passé plus de 15 ans à piloter des opérations, développer des marchés et diriger des équipes commerciales, marketing et créatives. Aujourd’hui, je m’appuie sur cette expérience pour concevoir des applications que les équipes utilisent au quotidien.
 
-Partenaire certifié Lovable L5 Diamond · **Top 1 % mondial des créateurs Lovable en 2025 et 2026**
+Je pars d’une décision concrète. Quelle offre mérite un investissement marketing ? Quel dossier demande une vérification humaine ? Je travaille ensuite avec les équipes sur les règles de décision, l’interface et les tests, jusqu’à la mise en service.
+
+**Partenaire certifié Lovable L5 Diamond** · Top 1 % mondial des créateurs Lovable en 2025 et 2026 · Professional Scrum Master I
+
+## Mes domaines d’intervention
+
+| Domaine | Ce que j’apporte |
+| :--- | :--- |
+| E-commerce et marketplaces | Évaluer la rentabilité d’une offre, comparer les canaux de vente et orienter les investissements marketing. |
+| Direction commerciale et CRM | Structurer le suivi des opportunités et aider les équipes à prioriser les relances. |
+| Création et expérience client | Relier direction artistique, qualité des contenus et simplicité du parcours d’achat. |
+| Automatisation et IA | Automatiser les tâches répétitives, rendre les décisions compréhensibles et prévoir une validation humaine pour les cas sensibles. |
 
 ## Lisière
 
-**Comment repérer une demande de formation sur Instagram sans devenir intrusif ?**
+**Quand faut-il répondre à un commentaire Instagram et quand vaut-il mieux s’abstenir ?**
 
-Pour le challenge Claude Partners consacré à l’École Naturo, j’ai conçu Lisière. L’outil analyse les commentaires, classe les demandes et propose des brouillons à relire. Il donne la priorité aux conversations déjà engagées.
+Pour le challenge Claude Partners consacré à l’École Naturo, j’ai conçu Lisière pour aider une équipe à reconnaître les demandes de formation. L’application explique ses choix, prépare des réponses et donne la priorité aux conversations déjà engagées.
 
-Si une personne demande comment étudier tout en gardant son emploi, Lisière propose de préciser ses disponibilités. Si son profil indique qu’elle est mineure, la consigne est d’écarter le contact.
+J’ai comparé deux approches sur un même lot de 120 commentaires fictifs. Avec les règles seules, Lisière a identifié 34 des 50 profils pertinents et retenu 13 profils à tort. Avec la relecture de Claude Haiku, elle a identifié **43 profils pertinents sur 50, sans faux positif sur ce lot**.
 
-Le moteur combine des règles et une relecture par Claude Haiku. Sur un lot de 120 commentaires fictifs, il a repéré **43 des 50 profils pertinents**, sans faux positif sur ce lot. La démonstration simule les actions sans publier sur Instagram.
-
-[Essayer Lisière](https://app--lisiere-naturo--9dcj9wcdbjjb.code.run/) · [Voir la démonstration vidéo](https://drive.google.com/file/d/192NnqTG1cQybv7gAFv1aT6dGfyJ4sbYA/view)
+[Essayer Lisière sur des données fictives](https://app--lisiere-naturo--9dcj9wcdbjjb.code.run/) · [Voir la démonstration vidéo](https://drive.google.com/file/d/192NnqTG1cQybv7gAFv1aT6dGfyJ4sbYA/view)
 
 ## Mon parcours
 
-| Période | Fonctions |
+| Période | Responsabilités |
 | :--- | :--- |
-| Depuis 2024 | Conception de produits numériques et IA appliquée |
-| 2018 à 2024 | Direction commerciale et marketing B2B |
-| 2014 à 2018 | Direction du développement international chez Global Négoce International |
-| 2009 à 2014 | Responsable des opérations et des projets en mission chez Microsoft France |
-| 2005 et 2006 | Analyste crédit chez Citi, puis chargé d’affaires chez ETEG |
+| Depuis 2024 | **Conception de produits numériques** · Cadrage métier, conception UX/UI, développement, tests et mise en service. |
+| 2018 à 2024 | **Direction commerciale et marketing B2B** · Management d’équipes, stratégie de fidélisation et pilotage commercial. |
+| 2014 à 2018 | **Développement international** · Négociation, réseaux de distribution et coordination des opérations export. |
+| 2009 à 2014 | **Opérations et projets** · Encadrement d’équipe et amélioration des processus en mission chez Microsoft France. |
+| 2005 et 2006 | **Banque et commerce** · Analyse crédit et gestion de clientèle professionnelle. |
 
-## Mon environnement de travail
-
-React · Supabase · PostgreSQL · Shopify · Lovable · Claude Code
+**Environnement technique** · React, Supabase, PostgreSQL, Shopify, Lovable et Claude Code
